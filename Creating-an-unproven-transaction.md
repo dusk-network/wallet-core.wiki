@@ -1,4 +1,4 @@
-To create an unproven transaction, all you have to call `execute()` in `ffi.rs`. This will return the bytes of the unproven transaction which can be stored in a medium to be later sent to the network as convenient. 
+To create an unproven transaction, you have to call `execute()` in `ffi.rs`. This will return the bytes of the unproven transaction which can be stored in a medium to be later sent to the network as convenient. 
 
 To send the transaction to the blockchain, you have to convert the bytes of the unproven transaction and convert it to var bytes using the `unproven_tx_to_bytes` in `compact/tx.rs`. The output of this function can be directly sent through the node.
 
