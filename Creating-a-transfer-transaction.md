@@ -41,3 +41,5 @@ export function transfer(wasm, seed, sender, receiver, amount) {
   );
 }
 ```
+
+See [how to implement `execute`](https://github.com/dusk-network/wallet-core/wiki/Sending-the-transaction-to-the-node)
