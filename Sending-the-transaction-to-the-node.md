@@ -1,5 +1,7 @@
 To send the transaction to the node, obtain the rkyv serialized Unproven Transaction which can be obtained by calling `execute` in `ffi.rs`.
 
+This will give us a rkyv serialized unproven transaction.
+
 Then we convert the rkyv serialized unproven transaction to var bytes using 
 ```js
 const args = JSON.stringify({
