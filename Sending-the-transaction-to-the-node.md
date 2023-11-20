@@ -11,7 +11,9 @@ const args = JSON.stringify({
 const txSerialized = jsonFromBytes(call(wasm, args, wasm.unproven_tx_to_bytes)).serialized;
 ```
 
-Now we can send it to the node for proving. To obtain the proof, send the prove_execute request to the node
+Now we can send it to the node for proving!
+
+To obtain the proof, send the prove_execute request to the node
 
 ```js
 // send the prove execute
